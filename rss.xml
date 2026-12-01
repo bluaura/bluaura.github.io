@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.02)</title>
+      <link>https://bluaura.github.io/posts/2026-12-02-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-02-us-market.html</guid>
+      <description>S&amp;P 500 7,404.20(+0.81%) · NASDAQ 24,800.05(+1.31%). 반도체 지수 5% 급등에도 10년물 5% 재돌파·12/9 Fed 인상 확률 90%대·유가 5% 급등</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>매크로 브리핑 (2026.12.02)</title>
       <link>https://bluaura.github.io/posts/2026-12-02-macro.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-02-macro.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-20-amd-hunterbrook.html</guid>
       <description>5거래일 -16.4% 중 약 2/3는 Nvidia발 섹터 약세. 11/19 -7.72% 가운데 SOX 대비 초과 -5.3%p만 숏 리포트 몫. 펌웨어 의혹은 미입증, 중국·홍콩·싱가포르 청구 매출 35%가 실제 변수.</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 증시 브리핑 (2026.11.19)</title>
-      <link>https://bluaura.github.io/posts/2026-11-19-us-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-19-us-market.html</guid>
-      <description>S&amp;P 500 7,323.63(-0.23%) · NASDAQ 24,429.89(+0.42%) · Dow -1.11%. NVIDIA 호실적에도 -2.9%, Fed 12월 인상 전망 강화, Anthropic IPO 3 확정</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
