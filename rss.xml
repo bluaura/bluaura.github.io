@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>매크로 브리핑 (2026.12.02)</title>
+      <link>https://bluaura.github.io/posts/2026-12-02-macro.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-02-macro.html</guid>
+      <description>한국 11월 수출 +100.2%(1,216억$, 반도체 +264.9%)·美 ISM 55.4·JOLTS 770만 모두 예상 상회. 美 10년물 5.05% 재돌파 속 오늘 한국 CPI(예상 2.7%)·美 ADP 발표</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.01)</title>
       <link>https://bluaura.github.io/posts/2026-12-01-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-01-us-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-11-19-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-19-us-market.html</guid>
       <description>S&amp;P 500 7,323.63(-0.23%) · NASDAQ 24,429.89(+0.42%) · Dow -1.11%. NVIDIA 호실적에도 -2.9%, Fed 12월 인상 전망 강화, Anthropic IPO 3 확정</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>매크로 브리핑 (2026.11.19)</title>
-      <link>https://bluaura.github.io/posts/2026-11-19-macro.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-19-macro.html</guid>
-      <description>FOMC 10월 의사록: 거의 모든 위원이 추가 인상 지지, 2명은 12월 25bp 초과 검토. 엔비디아 3Q 매출 1,158억$ 상회에도 주가 반락, 코스피 5,067로 5,000선 회복</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
