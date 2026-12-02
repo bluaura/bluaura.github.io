@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.03)</title>
+      <link>https://bluaura.github.io/posts/2026-12-03-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-03-us-market.html</guid>
+      <description>S&amp;P 500 7,401.26(-0.04%) · NASDAQ 24,689.01(-0.45%) · Dow 51,257.32(+0.63%). Nvidia 대중 칩 유출 조사로 반도체 약세, 10년물 5.08%·FOMC 인상 임박, Salesforce 시간외 -10%</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>매크로 브리핑 (2026.12.03)</title>
       <link>https://bluaura.github.io/posts/2026-12-03-macro.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-03-macro.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-11-20-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-20-us-market.html</guid>
       <description>S&amp;P 500 7,175.83(-2.02%) · NASDAQ 23,879.20(-2.25%) · Dow -1,101pt(-2.19%). Fed 추가 인상 발언에 6일 연속 하락, Anthropic 상장 첫날 +17%, AMD -7.7%</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>NVIDIA FY2027 Q3 실적 리뷰: 서프라이즈인데 주가는 왜 내렸나</title>
-      <link>https://bluaura.github.io/posts/2026-11-20-nvda-q3-2027.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-20-nvda-q3-2027.html</guid>
-      <description>매출 $115.8B(+103%)로 컨센서스 6.2% 상회, FY2028 성장 전망 70%→75% 상향. 그런데 발표 후 2거래일 -6.1%. 어닝콜 질문의 절반은 금융지원이었고 사라진 지표 5개가 남는다.</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
