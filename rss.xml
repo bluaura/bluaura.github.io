@@ -19,6 +19,13 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>AI 주간 브리핑 (2026.12.02)</title>
+      <link>https://bluaura.github.io/posts/2026-12-02-ai-weekly.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-02-ai-weekly.html</guid>
+      <description>이번 주 AI 업계 주요 소식 30건. Amazon 1.1T 오픈웨이트 코딩 모델 Ergo 공개, Anthropic 차기 모델 사전학습 1월 연기, 한국 &#x27;모두의 AI&#x27; 12월 15일 출시 확정</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.01)</title>
       <link>https://bluaura.github.io/posts/2026-12-01-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-01-us-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-11-20-ant-ipo.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-20-ant-ipo.html</guid>
       <description>공모가 $83, 종가 $97.17(+17.1%), 완전희석 시총 약 $1.76T. GAAP EPS -$9.24로 P/E 불가, 목표가는 $76~155로 갈린다. 시초가 대비 -12.9%는 AI주 급락장 영향.</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>AMD 급락 진단: Hunterbrook 숏 리포트와 섹터 약세, 어디까지가 종목 몫인가</title>
-      <link>https://bluaura.github.io/posts/2026-11-20-amd-hunterbrook.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-20-amd-hunterbrook.html</guid>
-      <description>5거래일 -16.4% 중 약 2/3는 Nvidia발 섹터 약세. 11/19 -7.72% 가운데 SOX 대비 초과 -5.3%p만 숏 리포트 몫. 펌웨어 의혹은 미입증, 중국·홍콩·싱가포르 청구 매출 35%가 실제 변수.</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>

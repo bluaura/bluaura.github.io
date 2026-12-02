@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 주간 브리핑 (2026.12.02) · 블루오라 투자노트</title>
+<meta name="description" content="이번 주 AI 업계 주요 소식 30건. Amazon 1.1T 오픈웨이트 코딩 모델 Ergo 공개, Anthropic 차기 모델 사전학습 1월 연기, 한국 &#x27;모두의 AI&#x27; 12월 15일 출시 확정">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI 주간 브리핑 (2026.12.02)">
+<meta property="og:description" content="이번 주 AI 업계 주요 소식 30건. Amazon 1.1T 오픈웨이트 코딩 모델 Ergo 공개, Anthropic 차기 모델 사전학습 1월 연기, 한국 &#x27;모두의 AI&#x27; 12월 15일 출시 확정">
+<meta property="article:published_time" content="2026-12-02">
+<link rel="stylesheet" href="/assets/style.css">
+<script>
+(function(){var t=localStorage.getItem('theme');
+if(!t)t=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';
+document.documentElement.setAttribute('data-theme',t);})();
+</script>
+</head>
+<body>
+
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="/"><span class="brand-mark">B</span>블루오라 투자노트</a>
+  <nav class="nav">
+    <a href="/">홈</a>
+    <a href="/rss.xml">RSS</a>
+    <button class="theme-btn" id="themeBtn" aria-label="테마 전환">◐</button>
+  </nav>
+</div></header>
+
+<main class="wrap article">
+  <div class="article-head">
+    <a class="back" href="/">← 목록으로</a>
+    <h1>AI 주간 브리핑 (2026.12.02)</h1>
+    <p class="sub"><span class="tag">AI</span><span class="tag">주간브리핑</span><span class="tag">테크</span> &nbsp;2026-12-02</p>
+  </div>
+
+  <article class="article-body">
+<p>수집 기간: <strong>2026-11-25 ~ 2026-12-02</strong> (KST 기준 주간). 개발자에게 직접 영향이 있는 SDK·API·가격·오픈웨이트 소식에 비중을 두었다.</p>
+
+<div class="stats">
+  <div class="stat"><div class="label">수집 기사</div><div class="value">30건</div></div>
+  <div class="stat"><div class="label">주목 모델</div><div class="value">Amazon Ergo 1.1T</div></div>
+  <div class="stat"><div class="label">최대 인프라 발표</div><div class="value">GPU 20만+ (NVIDIA·이스라엘)</div></div>
+  <div class="stat"><div class="label">주목 이슈</div><div class="value">프런티어 개발 속도 조절</div></div>
+</div>
+
+<h2>이번 주 핵심 3가지</h2>
+<div class="callout">
+  <p><strong>1. Amazon, 첫 자체 오픈웨이트 모델 Ergo 공개</strong> — 1.1T 파라미터 MoE 코딩 모델을 Bedrock($1/$3 per 1M tokens)과 Hugging Face 가중치로 동시 배포. Claude Code·Codex·OpenCode·Kiro 호환.</p>
+  <p><strong>2. Anthropic, 차기 프런티어 모델 사전학습을 1월로 연기</strong> — Dario Amodei가 "AI가 AI를 만드는 속도"에 법적 제한을 두자는 5대 입법 원칙을 제시했고, OpenAI도 같은 날 공통 안전 기준을 제안.</p>
+  <p><strong>3. 한국 '모두의 AI' 12월 15일 정식 출시 확정</strong> — SKT·KT·카카오 3개 컨소시엄이 국산 모델 기반 대국민 AI 서비스를 공동 브랜드로 동시 출시.</p>
+</div>
+
+<h2>모델 출시·업데이트</h2>
+
+<h3>Amazon, 1.1T 오픈웨이트 코딩 모델 Ergo 출시</h3>
+<p>AWS re:Invent 첫날 Amazon이 자체 개발 오픈웨이트 모델 Ergo를 발표했다. 총 1.1T 파라미터, 토큰당 55B 활성 파라미터의 MoE 구조이며 Bedrock에서 Trainium3 기반으로 초당 400토큰 이상, 신규 Trainium3SR에서는 최대 2,200토큰/초를 낸다고 밝혔다. Amazon은 자사가 보고한 7개 코딩 벤치마크에서 미국산 오픈웨이트 중 1위라고 주장했다(분류 기준은 Amazon 자체 설정).</p>
+<p>가중치는 Hugging Face에서 받을 수 있고 SGLang·vLLM을 첫날부터 지원한다. 라이선스는 상업 이용·파인튜닝·재배포를 허용하되 사용 제한 정책(AUP)이 붙어 있어 엄밀한 의미의 "오픈소스"와는 구분해야 한다.</p>
+<p><a href="https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html">CNBC</a> · <a href="https://theintelligent.us/technology/2026/amazon-introduces-ergo-model-us-enterprise-control-over-ai-coding-tasks">The Intelligent</a> · 2026-12-01</p>
+
+<h3>Gemini 4 Argon, GA 7주 만에 가격 2배 인상</h3>
+<p>Google의 Gemini 4 Argon 가격이 12월 1일부로 두 배로 올랐다. 정식 출시 약 7주 만의 인상으로, 출시 직후 가격을 전제로 비용을 설계한 서비스는 청구서를 다시 확인해야 한다.</p>
+<p><a href="https://blog.mean.ceo/new-ai-model-releases-news-december-2026/">Mean CEO Blog</a> · 2026-12-01</p>
+
+<h3>OpenAI, GPT-6.2 과금 오류 수정 — 사용 한도 40% 빠르게 소진</h3>
+<p>GPT-6.2에서 사용량이 실제보다 많이 계산돼 구독자 한도가 약 40% 빨리 소진되던 문제를 OpenAI가 수정했다. 다른 모델은 영향이 없고, 대상자에게는 사용량 리셋이 한 차례 추가 지급됐다. 직전에 일부 Pro 사용자를 Chat·Work 단일 사용량 계량기로 옮기는 변경도 있었다.</p>
+<p><a href="https://samonai.substack.com/p/ai-brief-november-27-2026">Sam on AI</a> · 2026-11-27</p>
+
+<h3>NVIDIA, 문서 이미지 구조화 추출 모델 Nemotron 3.5 Parse 공개</h3>
+<p>NVIDIA가 문서 이미지에서 구조화 데이터를 뽑아내는 소형 모델 Nemotron 3.5 Parse를 Hugging Face에 공개했다. 합성 데이터셋, 파인튜닝 가이드, 추론 가속 경로를 함께 제공해 OCR·문서 처리 파이프라인에 바로 붙여볼 수 있다.</p>
+<p><a href="https://devhunt.org/news/2026-11-27">DevHunt</a> · 2026-11-27</p>
+
+<h3>Anthropic, Apple Watch용 Claude 앱 출시</h3>
+<p>Anthropic이 watchOS 26용 Claude 앱을 내놨다. 손목에서 음성으로 대화할 수 있고 모든 소비자 요금제에서 쓸 수 있으며, 커넥터 승인 흐름과 Enterprise 제한 사항이 문서화돼 있다.</p>
+<p><a href="https://explainx.ai/catch-up-on-ai/2026-12-02">ExplainX</a> · 2026-12-01</p>
+
+<h3>Mistral AI, Firefox 'Smart Window' 기능에 모델 공급</h3>
+<p>Mozilla Firefox의 Smart Window 기능이 Mistral AI 모델로 구동된다. 브라우저 내장 AI 기능에 유럽계 모델이 채택된 사례다.</p>
+<p><a href="https://aiagentsdirectory.com/news/ai-agents-daily-brief-november-27-2026">AI Agents Directory</a> · 2026-11-27</p>
+
+<h2>정책·규제</h2>
+
+<h3>Anthropic, 차기 모델 사전학습 1월로 연기 · Amodei '5대 입법 원칙' 제안</h3>
+<p>Anthropic이 다음 프런티어 모델의 사전학습을 최소 6주 늦춰 1월로 미루고 100명 이상의 엔지니어를 안전 업무로 재배치했다. Dario Amodei는 에세이에서 AI가 후속 모델 개발을 돕는 속도에 60~90일 수준의 제한을 거는 방안 등 5가지 입법 원칙을 제시했다.</p>
+<p><a href="https://geekblog.net/tag/ai-regulation/">GeekBlog</a> · <a href="https://aitoolsrecap.com/Blog/ai-news-december-01-2026">AI Tools Recap</a> · 2026-12-01</p>
+
+<h3>OpenAI, 프런티어 랩 공통 안전 기준 제안</h3>
+<p>같은 날 OpenAI도 AI 개발사 전반에 적용할 공통 안전장치를 제안했다. 다만 이미 채택된 규제가 아니며, 집행 방식에 대한 구체성은 Anthropic 제안보다 약하다는 평가다.</p>
+<p><a href="https://aiedgeinsights.com/ai-news-today-top-6-artificial-intelligence-updates-december-1-2026/">AI Edge Insights</a> · 2026-12-01</p>
+
+<h3>백악관 SI 태스크포스, 프런티어 AI 협약 법제화 추진</h3>
+<p>백악관 SI 태스크포스가 9월 OpenAI·Anthropic·Google·Meta·xAI·Nvidia 리더들이 서명한 프런티어 AI 협약을 의회가 법으로 성문화할 수 있도록 원칙안을 제출하겠다고 밝혔다.</p>
+<p><a href="https://explainx.ai/catch-up-on-ai/2026-12-02">ExplainX</a> · 2026-12-02</p>
+
+<h3>영국, AI 자발적 안전 표준 초안 수주 내 공개 예정</h3>
+<p>Andy Burnham 영국 총리가 AI 통제 상실 위험을 경고하며 안전 표준 강화를 예고했다. 초안은 자발적 표준 형태로 나올 예정이며, 강제력과 독립 검증 범위는 아직 불투명하다.</p>
+<p><a href="https://www.mlex.com/mlex/artificial-intelligence/articles/2561434">MLex</a> · 2026-12-01</p>
+
+<h3>EU, AI 규제 샌드박스 시행규칙 발효 · FRIA 템플릿 의견수렴</h3>
+<p>EU AI Act의 규제 샌드박스 운영 규칙(Implementing Regulation 2026/2487)이 12월 1일 전후로 효력을 갖고, Article 27 기본권 영향평가(FRIA) 템플릿 의견수렴도 진행 중이다. EU에 서비스를 배포하는 기업은 국경 간 샌드박스와 FRIA 양식을 실제 준비 항목으로 다뤄야 한다.</p>
+<p><a href="https://aiagentstore.ai/ai-agent-news/topic/legal-regulatory/2026-12-01">AI Agent Store</a> · 2026-12-01</p>
+
+<h2>산업 동향·기업</h2>
+
+<h3>AWS re:Invent — Trainium3SR, Greenlight, Vera Rubin 인스턴스</h3>
+<p>AWS가 추론 전용 칩 Trainium3SR, 에이전트를 정해진 범위 안에서 동작하게 하는 자동 추론 서비스 AWS Greenlight(프리뷰), NVIDIA Vera Rubin 기반 EC2 P7 인스턴스를 발표했다. Trainium3SR은 향후 다른 모델에도 Bedrock을 통해 개방된다.</p>
+<p><a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates">About Amazon</a> · 2026-12-01</p>
+
+<h3>NVIDIA, 이스라엘에 2030년까지 GPU 20만 개 이상 배치</h3>
+<p>NVIDIA가 Crusoe, Highrise AI, Nebius, SDS AI와 함께 이스라엘 AI 팩토리에 Blackwell·Rubin GPU 20만 개 이상을 2030년까지 단계적으로 투입한다고 발표했다. SDS AI는 2027년까지 Rubin GPU 30,240개를 추가한다.</p>
+<p><a href="https://www.globenewswire.com/news-release/2026/11/30/3412312/0/en/nvidia-and-partners-power-israel-s-ai-infrastructure-buildout.html">GlobeNewswire (NVIDIA)</a> · 2026-11-30</p>
+
+<h3>Google, 검색 기록 AI 학습 정책 일부 철회</h3>
+<p>Google이 검색 기록은 그대로 보관하면서 생성형 AI 학습 활용만 따로 끌 수 있는 별도 제어 항목을 Search Services History 안에 도입한다. 사용자 반발을 받아들인 정책 후퇴다.</p>
+<p><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/">The Neuron</a> · 2026-11-30</p>
+
+<h3>Apple–OpenAI 영업비밀 소송 격화</h3>
+<p>Apple이 OpenAI가 빼낸 영업비밀 규모를 최소 481건으로 늘려 법원에 제출했고, OpenAI는 Apple을 상대로 맞소송을 냈다. OpenAI의 하드웨어 사업과 IPO 일정에 부담 요인이다.</p>
+<p><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/">The Neuron</a> · 2026-12-01</p>
+
+<h3>Microsoft, AI 침투 테스트 프레임워크 ARTEX 악용 경고</h3>
+<p>Microsoft Threat Intelligence에 따르면 7월 공개된 AI 기반 침투 테스트 프레임워크 ARTEX가 Salt Typhoon 등 국가 배후·금전 목적 공격 그룹의 도구로 쓰이고 있다. 공격자가 범위만 정하면 AI 에이전트가 단계별 계획·도구 실행·보고를 자동으로 수행한다.</p>
+<p><a href="https://samonai.substack.com/p/ai-brief-november-27-2026">Sam on AI</a> · 2026-11-27</p>
+
+<h3>OpenAI, 기업 프롬프트 보호 'Private Inference' 시험</h3>
+<p>OpenAI가 모델 실행 중에도 기업 고객의 프롬프트를 보호하는 Private Inference를 테스트 중이다. Apple이 Siri 클라우드 요청에 쓰는 방식과 유사한 접근이다.</p>
+<p><a href="https://samonai.substack.com/p/ai-brief-november-27-2026">Sam on AI</a> · 2026-11-27</p>
+
+<h2>투자·M&amp;A</h2>
+
+<h3>Anthropic 주가, 공모가 하회 후 사상 최고 종가로 반등</h3>
+<p>11월 상장한 Anthropic(NASDAQ: ANT)이 한때 공모가 아래로 내려갔다가 사상 최고 종가를 기록했다. Anthropic IPO는 9억 8천만 주, 주당 $83, 총 $81.3B 규모였다.</p>
+<p><a href="https://kalkine.com/news/artificial-intelligence/nvidia-nasdaqnvda-backs-israels-ai-ambitions-with-200000-gpu-infrastructure-push">Kalkine</a> · <a href="https://primores.org/blog/ai-acquisitions-and-funding-trends/">Primores</a> · 2026-12-01</p>
+
+<h3>Nuvacore, $200M 이상 Series A 마무리 단계</h3>
+<p>Nuvacore가 2억 달러 이상 규모의 Series A 라운드를 마무리하고 있다고 발표했다.</p>
+<p><a href="https://aiedgeinsights.com/ai-news-today-top-6-artificial-intelligence-updates-december-1-2026/">AI Edge Insights</a> · 2026-11-30</p>
+
+<h3>XEBO.ai $10.5M · Sequent $2.2M 등 응용 AI 초기 투자</h3>
+<p>두바이 기반 경험관리 플랫폼 XEBO.ai가 Emirates Growth Fund로부터 $10.5M Series A를 받았다. 런던의 Sequent는 개발자가 소프트웨어 동작을 수학적으로 검증하도록 돕는 AI 도구로 $2.2M pre-seed를 유치했다.</p>
+<p><a href="https://startupcorners.com/digest/funding-digest-2026-11-26">Startup Corners</a> · 2026-11-26</p>
+
+<h3>아르토에이아이, 산업용 온디바이스 음성 AI로 시드 투자 유치</h3>
+<p>국내 스타트업 아르토에이아이가 산업 현장용 온디바이스 음성 AI로 시드 투자를 받았다. 소음 환경·네트워크 제약이 큰 현장에서 로컬 추론 수요가 커지고 있다는 신호다.</p>
+<p><a href="https://ainews-nexon.vercel.app/">AI NEWS Daily Brief (AI타임스 요약)</a> · 2026-12-01</p>
+
+<h2>연구·기술</h2>
+
+<h3>"Are AI Watermarks Valid?" — 워터마킹 유효성에 의문</h3>
+<p>AI 생성물 워터마크의 타당성 자체를 검증한 arXiv 논문이 공개됐다. AI 출처 표시(provenance) 규제가 워터마크를 전제로 설계되는 상황에서 파장이 예상된다.</p>
+<p><a href="http://arxiv.org/abs/2611.41706v1">arXiv</a> · <a href="https://github.com/HuggerHustle/ai-radar/issues/373">ai-radar 다이제스트</a> · 2026-12-01</p>
+
+<h3>EnvOpt — 에이전트 후학습용 환경을 폐루프로 최적화</h3>
+<p>에이전트 post-training에 쓰는 환경 자체를 학습 결과에 맞춰 반복 개선하는 방법을 제안했다. 환경 구축 비용을 줄이는 방향의 연구다.</p>
+<p><a href="http://arxiv.org/abs/2611.41901v1">arXiv</a> · 2026-12-01</p>
+
+<h3>MobileJudgeBench — 모바일 에이전트 평가용 LLM-as-a-judge 벤치마크</h3>
+<p>6개 모바일 에이전트 벤치마크, 4개 에이전트 모델, 59개 앱에 걸친 사람이 라벨링한 궤적 931개로 LLM 심판의 신뢰도를 측정한다. 모바일 앱 자동화·자동 테스트에서 LLM 판정을 쓰는 팀에게 참고가 된다.</p>
+<p><a href="https://arxiv.org/list/cs.AI/new">arXiv cs.AI</a> · 2026-12-01</p>
+
+<h3>소형 오픈 MoE 모델 × 코딩 하네스 협업 평가</h3>
+<p>Qwen3-Coder-30B-A3B, Nemotron-Nano-3-30B, gpt-oss-20b, Gemma-4-26B-A4B를 Codex CLI, OpenCode, mini-SWE-agent 등 하네스와 조합해 SWE-bench-Live MultiLang 413개 이슈에서 비교했다. 같은 모델이라도 하네스 선택에 따라 결과가 달라진다는 점을 다룬다.</p>
+<p><a href="https://arxiv.org/list/cs.AI/new">arXiv cs.AI</a> · 2026-12-01</p>
+
+<h3>Google Research 에이전트 Cogentic, 수학 논문 6편 생성</h3>
+<p>Google Research의 AI 에이전트 Cogentic이 Gemini 4로 수학 논문 6편을 하루에 만들어냈다. 자동화된 연구(auto-research) 흐름의 사례다.</p>
+<p><a href="https://aiagentsdirectory.com/news/ai-agents-daily-brief-november-27-2026">AI Agents Directory</a> · 2026-11-25</p>
+
+<h2>한국 AI 소식</h2>
+
+<h3>'모두의 AI' 공동 브랜드 확정, 12월 15일 동시 출시</h3>
+<p>과기정통부와 SKT·카카오·KT 3개 컨소시엄이 국산 AI 모델 기반 대국민 서비스의 공동 브랜드를 '모두의 AI'로 확정했다. 3개 서비스가 15일 함께 출시되며, SKT는 앱 설치 없이 전화·문자로 쓰는 방식을 내세웠다. 정부는 해외 유료 서비스 성능의 90% 이상을 확보했다고 밝혔다.</p>
+<p><a href="https://newspim.com/news/view/20261202000610">뉴스핌</a> · <a href="https://www.fnnews.com/news/202612021113451821">파이낸셜뉴스</a> · 2026-12-02</p>
+
+<h3>이재명 대통령, '모두의 AI' 이용자 대상 '데이터 배당' 제안</h3>
+<p>이용자가 만든 데이터가 AI 학습에 기여한 만큼 경제적 대가를 주는 방안 검토를 지시했다. 학습 포인트를 지역화폐로 바꾸는 아이디어도 언급됐고, 정부는 27개 기관의 46개 공공 AI 서비스를 순차 연계할 계획이다.</p>
+<p><a href="https://view.asiae.co.kr/article/2026120111553333752">아시아경제</a> · 2026-12-01</p>
+
+<h3>네이버·카카오, 실행형 AI 에이전트 경쟁 본격화</h3>
+<p>네이버는 연내 개인형 AI 에이전트 앱 출시를 준비 중이고, 카카오는 12월 카카오톡 기반 '카나나 스페이스' 비공개 테스트를 시작한다. 두 회사 모두 화면 조작 대신 자사 서비스 API를 AI가 호출하는 방식으로 검색·예약·결제를 처리한다.</p>
+<p><a href="https://www.kpinews.kr/newsView/1065595313300094">KPI뉴스</a> · 2026-12-01</p>
+
+<h3>LG전자, 첫 이족보행 휴머노이드 완성 · CES 2027 공개 예정</h3>
+<p>LG전자가 NVIDIA Isaac GR00T 기반 이족보행 휴머노이드를 완성하고 CES 2027에서 공개할 예정이다. 액추에이터(LG전자)·센서(LG이노텍)·배터리(LG에너지솔루션)를 결합한 '원LG' 방식이다.</p>
+<p><a href="https://ainews-nexon.vercel.app/">AI NEWS Daily Brief (AI타임스 요약)</a> · 2026-12-01</p>
+
+<h2>트렌드 종합</h2>
+<blockquote>
+  <p>이번 주는 "속도"를 두고 두 방향이 동시에 나타났다. 한쪽에서는 Anthropic이 사전학습을 미루고 OpenAI·백악관·영국이 프런티어 개발 속도와 안전 기준을 제도화하려 움직였다. 다른 쪽에서는 Amazon이 1.1T 오픈웨이트 코딩 모델과 전용 추론 칩을 내놓고, NVIDIA가 국가 단위 GPU 증설을 발표하며 인프라 경쟁을 가속했다.</p>
+  <p>가격 측면에서는 Gemini 4 Argon 가격 2배 인상, GPT-6.2 과금 오류처럼 "같은 모델도 비용이 수시로 바뀐다"는 신호가 이어졌다. 국내에서는 '모두의 AI' 출시와 네이버·카카오의 API 기반 실행형 에이전트가 맞물리며 소비자 AI 에이전트 시장이 12월에 본격 개막한다.</p>
+</blockquote>
+
+<h2>개발자 관점 시사점</h2>
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>항목</th><th>시사점</th><th>액션</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Amazon Ergo</td><td>미국산 상업 이용 가능 오픈웨이트 코딩 모델 등장. 중국산 모델 규제 리스크를 피할 선택지</td><td>Claude Code·Codex·OpenCode에서 백엔드로 연결해 비용·품질 비교. 라이선스 AUP 조항 확인</td></tr>
+    <tr><td>가격 변동</td><td>Gemini 4 Argon 2배 인상, GPT-6.2 한도 계산 오류</td><td>모델 호출부를 추상화해 하루 안에 교체 가능하게 설계. 월별 청구 모니터링 자동화</td></tr>
+    <tr><td>온디바이스·문서 AI</td><td>Nemotron 3.5 Parse, 산업용 온디바이스 음성 AI 투자</td><td>OCR·STT 파이프라인에 소형 모델 적용 검토</td></tr>
+    <tr><td>에이전트 평가</td><td>MobileJudgeBench, 하네스별 성능 차이 연구</td><td>모바일 자동 테스트에 LLM 판정 사용 시 사람 라벨 샘플로 교차 검증</td></tr>
+    <tr><td>보안</td><td>ARTEX 같은 AI 공격 도구의 실전 악용</td><td>앱·서버의 인증·로그 이상 탐지 점검, 에이전트 권한 최소화</td></tr>
+    <tr><td>국내 에이전트 생태계</td><td>'모두의 AI'·카카오 PlayMCP 등 API 연동형 에이전트 확산</td><td>자사 서비스 기능을 MCP/API로 노출해 에이전트 연동 기회 확보</td></tr>
+  </tbody>
+</table>
+</div>
+
+
+    <div class="disclaimer">
+      이 글은 개인적인 학습과 기록을 위한 것이며, 특정 종목의 매수·매도를 권유하지 않습니다.
+      일정과 수치는 발표 시점에 변경될 수 있으므로 반드시 원문을 확인하시기 바랍니다.
+      투자 판단과 그 결과에 대한 책임은 투자자 본인에게 있습니다.
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer"><div class="wrap">
+  <span>© 2026 bluaura</span>
+  <span>본 블로그의 모든 글은 정보 제공 목적이며 투자 권유가 아닙니다.</span>
+</div></footer>
+
+<script>
+var btn=document.getElementById('themeBtn');
+btn&&btn.addEventListener('click',function(){
+  var r=document.documentElement,n=r.getAttribute('data-theme')==='dark'?'light':'dark';
+  r.setAttribute('data-theme',n);localStorage.setItem('theme',n);
+});
+</script>
+</body>
+</html>
