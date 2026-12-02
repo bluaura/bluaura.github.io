@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>매크로 브리핑 (2026.12.03)</title>
+      <link>https://bluaura.github.io/posts/2026-12-03-macro.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-03-macro.html</guid>
+      <description>美 11월 ADP +7.6만으로 컨센서스(+8.0만) 부합, 韓 11월 CPI 2.7%·근원 2.9%로 근원 상승. Citi가 1월 추가 인상을 전망에 넣었고 美 10년물은 장중 5.13%. 오늘 밤 ISM 서비스업, 12/4 NFP가 FOMC 전 마지막 관문.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.02)</title>
       <link>https://bluaura.github.io/posts/2026-12-02-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-02-us-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-11-20-nvda-q3-2027.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-20-nvda-q3-2027.html</guid>
       <description>매출 $115.8B(+103%)로 컨센서스 6.2% 상회, FY2028 성장 전망 70%→75% 상향. 그런데 발표 후 2거래일 -6.1%. 어닝콜 질문의 절반은 금융지원이었고 사라진 지표 5개가 남는다.</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>한국 증시 브리핑 (2026.11.20)</title>
-      <link>https://bluaura.github.io/posts/2026-11-20-kr-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-20-kr-market.html</guid>
-      <description>KOSPI 4,869.96(-5.21%) · KOSDAQ 645.68(-5.71%). 美 AI주 투매·AMD 쇼크·삼성 중국향 칩 출하 중단 보도에 &#x27;검은 금요일&#x27;, 양 시장 매도 사이드카</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
