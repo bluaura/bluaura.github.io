@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>매크로 브리핑 (2026.12.04)</title>
+      <link>https://bluaura.github.io/posts/2026-12-04-macro.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-04-macro.html</guid>
+      <description>오늘 밤 22:30 美 11월 NFP(컨센서스 +9만·실업률 4.1%) 발표. 어젯밤 ISM 서비스업 55.8(예상 54.5)·실업수당 18.1만(1969년 이후 최저)으로 연준 1월 연속 인상 확률 71.5%로 상승</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.03)</title>
       <link>https://bluaura.github.io/posts/2026-12-03-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-03-us-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-11-21-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-21-us-market.html</guid>
       <description>S&amp;P 500 6,910.39(-3.70%) · NASDAQ 22,617.73(-5.28%). AI 매도 가속에 S&amp;P 500·Dow 조정 진입, Nvidia -14%·반도체 투매, VIX 35.9</description>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>카탈리스트 캘린더 (2026.11.21 기준)</title>
-      <link>https://bluaura.github.io/posts/2026-11-21-catalyst-calendar.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-21-catalyst-calendar.html</guid>
-      <description>향후 30/60/90일 시장 주요 이벤트와 영향도 정리</description>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
