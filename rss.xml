@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.04)</title>
+      <link>https://bluaura.github.io/posts/2026-12-04-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-04-us-market.html</guid>
+      <description>S&amp;P 500 7,405.98(+0.06%) · NASDAQ 24,773.02(+0.34%) · Dow 51,156.87(-0.20%). NSA 양자내성암호 권고로 보안·양자주 급등, Bitcoin 12% 급락, 12월 FOMC 인상 경계</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>매크로 브리핑 (2026.12.04)</title>
       <link>https://bluaura.github.io/posts/2026-12-04-macro.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-04-macro.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-23-kr-market.html</guid>
       <description>KOSPI 4,708.54(-3.31%) · KOSDAQ 635.45(-1.58%). 美 반도체지수 10.7% 폭락 여파로 2거래일 연속 사이드카, 정부 증안펀드 준비에도 연초 수준 회귀</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 증시 브리핑 (2026.11.21)</title>
-      <link>https://bluaura.github.io/posts/2026-11-21-us-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-21-us-market.html</guid>
-      <description>S&amp;P 500 6,910.39(-3.70%) · NASDAQ 22,617.73(-5.28%). AI 매도 가속에 S&amp;P 500·Dow 조정 진입, Nvidia -14%·반도체 투매, VIX 35.9</description>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
