@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.05)</title>
+      <link>https://bluaura.github.io/posts/2026-12-05-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-05-us-market.html</guid>
+      <description>S&amp;P 500 7,297.07(-1.47%) · NASDAQ 24,186.78(-2.37%). OpenAI 매출 정체 보도·Nvidia 10-Q 지연에 AI·반도체 급락, 11월 고용 -6,000명에도 12/9 Fed 인상 전망 유지</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.04)</title>
       <link>https://bluaura.github.io/posts/2026-12-04-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-04-us-market.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-24-kr-market.html</guid>
       <description>KOSPI 5,006.03(+6.32%) · KOSDAQ 665.88(+4.79%). 젠슨 황 Nvidia 복귀에 3거래일 만에 5000선 회복, 외국인 8거래일 만에 순매수·로봇주 급등</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>매크로 브리핑 (2026.11.23)</title>
-      <link>https://bluaura.github.io/posts/2026-11-23-macro.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-23-macro.html</guid>
-      <description>오늘 한국 11월 1~20일 수출·美 PMI 속보 발표. 지난주 AI 매도로 코스피 -7.95%·S&amp;P 500 조정 진입, JPMorgan은 연준 3연속 인상으로 선회. 11/25 PCE·11/26 금통위가 분수령</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
