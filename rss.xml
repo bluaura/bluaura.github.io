@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.08)</title>
+      <link>https://bluaura.github.io/posts/2026-12-08-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-08-us-market.html</guid>
+      <description>S&amp;P 500 7,222.54(-1.02%) · NASDAQ 23,826.04(-1.49%). Nvidia 10-Q 지연·Tesla-SpaceX 합병 결렬에 AI주 급락, FOMC 인상 대기</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>한국 증시 브리핑 (2026.12.07)</title>
       <link>https://bluaura.github.io/posts/2026-12-07-kr-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-07-kr-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-11-25-kr-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-25-kr-market.html</guid>
       <description>KOSPI 4,697.51(-6.16%) · KOSDAQ 650.64(-2.29%). 젠슨 황 랠리 하루 만에 반납, 美 반도체 급락에 삼성전자 -9.87%·SK하이닉스 -11.05%, 외국인 1.9조 순매도</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>AI 주간 브리핑 (2026.11.25)</title>
-      <link>https://bluaura.github.io/posts/2026-11-25-ai-weekly.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-25-ai-weekly.html</guid>
-      <description>이번 주 AI 업계 주요 소식 30건. Anthropic 사상 최대 IPO 상장, GPT-6.2·Gemini 4 Neon 출시로 미드티어 가격 경쟁, Nvidia 젠슨 황 복귀</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
