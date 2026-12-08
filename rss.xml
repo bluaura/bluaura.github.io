@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.09)</title>
+      <link>https://bluaura.github.io/posts/2026-12-09-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-09-us-market.html</guid>
+      <description>S&amp;P 500 7,257.08(+0.48%) · NASDAQ 24,026.11(+0.84%). Microsoft 주도 소프트웨어 반등, FOMC 25bp 인상·Nvidia 10-Q·Broadcom 실적 D-1</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>매크로 브리핑 (2026.12.09)</title>
       <link>https://bluaura.github.io/posts/2026-12-09-macro.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-09-macro.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-26-kr-market.html</guid>
       <description>KOSPI 4,711.21(+0.29%) · KOSDAQ 655.71(+0.78%). 전날 6% 폭락 뒤 반등했지만 BOK 기준금리 3.25% 인상과 외국인 매도 전환에 상승폭 반납, SpaceX 위성 승인에 우주항공주 급등</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 증시 브리핑 (2026.11.25)</title>
-      <link>https://bluaura.github.io/posts/2026-11-25-us-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-25-us-market.html</guid>
-      <description>S&amp;P 500 7,201.09(-0.50%) · NASDAQ 23,733.54(-1.48%) · Dow 50,018.70(+0.85%). Huang 복귀 랠리 하루 만에 반도체 급락, 가치주 로테이션·12월 Fed 인상 경계</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
