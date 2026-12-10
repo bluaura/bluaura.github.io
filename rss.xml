@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>매크로 브리핑 (2026.12.11)</title>
+      <link>https://bluaura.github.io/posts/2026-12-11-macro.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-11-macro.html</guid>
+      <description>美 11월 CPI 헤드라인 -0.1%·근원 +0.2%(전년비 2.9%)로 컨센서스 부합. 그러나 주거비 재가속에 1월 연속 인상 확률이 약 80%로 오르고 AI 자금난 우려까지 겹쳐 뉴욕 3대 지수가 장중 -3% 가까이 급락. Morgan Stanley는 2027년 3회 인상으로 전환.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.10)</title>
       <link>https://bluaura.github.io/posts/2026-12-10-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-10-us-market.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-28-catalyst-calendar.html</guid>
       <description>12/10 FOMC(인상 유력)·AVGO·국내 동시만기·미 CPI 한날 집중. MU 12/18, 금통위 1/14, FOMC 1/28, NVDA 2월 말까지 90일 일정</description>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 증시 브리핑 (2026.11.27)</title>
-      <link>https://bluaura.github.io/posts/2026-11-27-us-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-27-us-market.html</guid>
-      <description>S&amp;P 500 7,182.78(-0.25%) · NASDAQ 23,585.80(-0.62%). 장중 AI·반도체 투매 후 V자 회복, PCE 3.8%·관세안에 12월 Fed 인상 확률 97%</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
