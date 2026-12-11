@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.12)</title>
+      <link>https://bluaura.github.io/posts/2026-12-12-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-12-us-market.html</guid>
+      <description>S&amp;P 500 7,066.17(+0.28%) · NASDAQ 23,587.96(+1.09%) · Dow 48,993.88(-0.31%). 목요일 급락 후 Broadcom 주도 반등, 유가 6% 폭락에 에너지주 약세. 주간으론 Fed 인상·AI 자금조달 우려로 3대 지수 -2.5~-3.5%</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.11)</title>
       <link>https://bluaura.github.io/posts/2026-12-11-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-11-us-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-11-30-macro.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-30-macro.html</guid>
       <description>오늘 08:00 한국 10월 산업활동동향(9월 +3.0%로 15년 반 만의 최대) 반락 폭, 내일 11월 수출(전망 +96.8%) 주목. 코스피 외국인 1.1조 순매수로 4,915 회복했지만 美 10년물 4.94%로 상승, 12월 연준 인상 97%·1월 연속 인상 60% 반영</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>한국 증시 브리핑 (2026.11.30)</title>
-      <link>https://bluaura.github.io/posts/2026-11-30-kr-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-11-30-kr-market.html</guid>
-      <description>KOSPI 5,221.17(+6.21%) · KOSDAQ 736.55(+3.89%). 증안펀드 확대·美 반도체 반등·MSCI 수급에 외국인 3.2조 순매수, SK하이닉스 +11% 삼성전자 +7%</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
