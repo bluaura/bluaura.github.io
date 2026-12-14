@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.15)</title>
+      <link>https://bluaura.github.io/posts/2026-12-15-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-15-us-market.html</guid>
+      <description>S&amp;P 500 6,984.58(-1.15%) · NASDAQ 23,308.75(-1.18%). 반도체 급락(SOX -3.07%)·Fed 추가 인상 우려로 S&amp;P 500 조정 영역 재진입, Oracle OCI +146%에도 FCF -244억 달러</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>매크로 브리핑 (2026.12.15)</title>
       <link>https://bluaura.github.io/posts/2026-12-15-macro.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-15-macro.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-12-02-kr-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-02-kr-market.html</guid>
       <description>KOSPI 5,348.86(+1.22%) · KOSDAQ 732.20(+0.07%). 외국인 9,540억 순매수로 5거래일 연속 상승, 장중 5,461 후 Nvidia 청문회·금리 부담에 상승폭 축소. 미 전력망 법안에 전선주 급등</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>AI 주간 브리핑 (2026.12.02)</title>
-      <link>https://bluaura.github.io/posts/2026-12-02-ai-weekly.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-02-ai-weekly.html</guid>
-      <description>이번 주 AI 업계 주요 소식 30건. Amazon 1.1T 오픈웨이트 코딩 모델 Ergo 공개, Anthropic 차기 모델 사전학습 1월 연기, 한국 &#x27;모두의 AI&#x27; 12월 15일 출시 확정</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
