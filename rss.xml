@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>매크로 브리핑 (2026.12.15)</title>
+      <link>https://bluaura.github.io/posts/2026-12-15-macro.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-15-macro.html</guid>
+      <description>오늘 밤 美 11월 PPI(근원 예상 +0.2%) 발표. 1월 인상 확률은 약 80%에서 74~77%로 진정, 12/11 코스피 -5.36% 급락 후 반등, 韓 12월 초순 수출 +83.4%</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>테슬라 테라팹(Terafab) 해부: 무엇을 얼마나 만들고, 메모리·NVIDIA에 무슨 의미인가</title>
       <link>https://bluaura.github.io/posts/2026-12-14-tsla-terafab.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-14-tsla-terafab.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-02-ai-weekly.html</guid>
       <description>이번 주 AI 업계 주요 소식 30건. Amazon 1.1T 오픈웨이트 코딩 모델 Ergo 공개, Anthropic 차기 모델 사전학습 1월 연기, 한국 &#x27;모두의 AI&#x27; 12월 15일 출시 확정</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 증시 브리핑 (2026.12.01)</title>
-      <link>https://bluaura.github.io/posts/2026-12-01-us-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-01-us-market.html</guid>
-      <description>S&amp;P 500 7,344.73(+0.65%) · NASDAQ 24,479.21(+1.45%). AI·반도체 반등에 월말 상승했지만 2008년 이후 최악의 11월 마감, 12월 Fed 인상과 금요일 고용지표 주목</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
