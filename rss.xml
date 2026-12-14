@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>한국 증시 브리핑 (2026.12.14)</title>
+      <link>https://bluaura.github.io/posts/2026-12-14-kr-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-14-kr-market.html</guid>
+      <description>KOSPI 5,131.24(+1.32%) · KOSDAQ 734.17(+3.71%). 검은 금요일 폭락 후 美 반도체 반등·유가 급락에 회복, 외국인 7거래일 연속 매도·SK하이닉스 자사주 매입 종료 임박</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.12)</title>
       <link>https://bluaura.github.io/posts/2026-12-12-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-12-us-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-12-01-macro.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-01-macro.html</guid>
       <description>오늘 09:00 한국 11월 수출(전망 +96.8%, 흑자 480억 달러)과 자정 美 ISM 제조업(컨센서스 55.0) 발표. 10월 산업활동은 생산 -2.1%·소매 -4.2%로 트리플 감소했지만, 코스피는 외국인 3.2조 순매수·증안펀드 가동에 +6.21% 급등해 5,221 회복. 12월 연준 인상 99.6% 반영</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>한국 증시 브리핑 (2026.12.01)</title>
-      <link>https://bluaura.github.io/posts/2026-12-01-kr-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-01-kr-market.html</guid>
-      <description>KOSPI 5,284.58(+1.21%) · KOSDAQ 731.72(-0.66%). 11월 수출 사상 최대·증안펀드 납입·외국인 1조 순매수로 4일 연속 반등, 장중 5,393 찍고 차익실현</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
