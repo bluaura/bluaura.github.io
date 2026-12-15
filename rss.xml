@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>매크로 브리핑 (2026.12.16)</title>
+      <link>https://bluaura.github.io/posts/2026-12-16-macro.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-16-macro.html</guid>
+      <description>美 11월 근원 PPI +0.4%로 예상(+0.2%) 두 배, 1월 인상 확률 78~86%로 상승. S&amp;P 500 -1.30%, 코스피 5,010·원/달러 1,344원. 오늘 밤 소매판매 발표</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.15)</title>
       <link>https://bluaura.github.io/posts/2026-12-15-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-15-us-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-12-02-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-02-us-market.html</guid>
       <description>S&amp;P 500 7,404.20(+0.81%) · NASDAQ 24,800.05(+1.31%). 반도체 지수 5% 급등에도 10년물 5% 재돌파·12/9 Fed 인상 확률 90%대·유가 5% 급등</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>매크로 브리핑 (2026.12.02)</title>
-      <link>https://bluaura.github.io/posts/2026-12-02-macro.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-02-macro.html</guid>
-      <description>한국 11월 수출 +100.2%(1,216억$, 반도체 +264.9%)·美 ISM 55.4·JOLTS 770만 모두 예상 상회. 美 10년물 5.05% 재돌파 속 오늘 한국 CPI(예상 2.7%)·美 ADP 발표</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
