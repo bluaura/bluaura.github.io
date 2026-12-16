@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>매크로 브리핑 (2026.12.17)</title>
+      <link>https://bluaura.github.io/posts/2026-12-17-macro.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-17-macro.html</guid>
+      <description>美 11월 소매판매 0.0%로 부합, 컨트롤그룹은 +0.7%로 예상(+0.4%) 상회. 반면 12월 종합 PMI는 51.3으로 9개월 최저. 1월 인상 확률 82.7%, S&amp;P 500 +1.17% 반등, 원/달러 1,350원</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.16)</title>
       <link>https://bluaura.github.io/posts/2026-12-16-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-16-us-market.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-04-kr-market.html</guid>
       <description>KOSPI 5,241.55(-5.01%) · KOSDAQ 711.39(-5.92%). OpenAI 매출 정체 보도에 삼성전자·SK하이닉스 6%대 급락, 양 시장 매도 사이드카</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 증시 브리핑 (2026.12.03)</title>
-      <link>https://bluaura.github.io/posts/2026-12-03-us-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-03-us-market.html</guid>
-      <description>S&amp;P 500 7,401.26(-0.04%) · NASDAQ 24,689.01(-0.45%) · Dow 51,257.32(+0.63%). Nvidia 대중 칩 유출 조사로 반도체 약세, 10년물 5.08%·FOMC 인상 임박, Salesforce 시간외 -10%</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
