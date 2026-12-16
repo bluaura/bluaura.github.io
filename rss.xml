@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.17)</title>
+      <link>https://bluaura.github.io/posts/2026-12-17-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-17-us-market.html</guid>
+      <description>S&amp;P 500 6,974.08(+1.17%) · NASDAQ 23,448.50(+1.48%). 중국발 칩 수출 확대 기대와 Apple-Micron 85억 달러 계약에 반도체지수 +5.99%, 금리·달러·유가도 동반 상승</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>매크로 브리핑 (2026.12.17)</title>
       <link>https://bluaura.github.io/posts/2026-12-17-macro.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-17-macro.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-12-04-macro.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-04-macro.html</guid>
       <description>오늘 밤 22:30 美 11월 NFP(컨센서스 +9만·실업률 4.1%) 발표. 어젯밤 ISM 서비스업 55.8(예상 54.5)·실업수당 18.1만(1969년 이후 최저)으로 연준 1월 연속 인상 확률 71.5%로 상승</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>한국 증시 브리핑 (2026.12.04)</title>
-      <link>https://bluaura.github.io/posts/2026-12-04-kr-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-04-kr-market.html</guid>
-      <description>KOSPI 5,241.55(-5.01%) · KOSDAQ 711.39(-5.92%). OpenAI 매출 정체 보도에 삼성전자·SK하이닉스 6%대 급락, 양 시장 매도 사이드카</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
