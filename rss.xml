@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.18)</title>
+      <link>https://bluaura.github.io/posts/2026-12-18-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-18-us-market.html</guid>
+      <description>S&amp;P 500 7,196.60(+3.19%) · NASDAQ 24,420.18(+4.14%). Anthropic $17B 칩 조달설에 Nvidia +11.9%, AI·반도체 이틀째 폭등. Micron은 호실적에도 시간외 약 -5%</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.17)</title>
       <link>https://bluaura.github.io/posts/2026-12-17-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-17-us-market.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-05-catalyst-calendar.html</guid>
       <description>향후 30/60/90일 시장 주요 이벤트와 영향도 정리</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 증시 브리핑 (2026.12.04)</title>
-      <link>https://bluaura.github.io/posts/2026-12-04-us-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-04-us-market.html</guid>
-      <description>S&amp;P 500 7,405.98(+0.06%) · NASDAQ 24,773.02(+0.34%) · Dow 51,156.87(-0.20%). NSA 양자내성암호 권고로 보안·양자주 급등, Bitcoin 12% 급락, 12월 FOMC 인상 경계</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
