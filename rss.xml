@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.19)</title>
+      <link>https://bluaura.github.io/posts/2026-12-19-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-19-us-market.html</guid>
+      <description>S&amp;P 500 7,301.33(+1.46%) · NASDAQ 24,888.18(+1.92%). 3일 연속 반등·사상 최대 쿼드러플 위칭, Micron 호실적에도 -6.2%, Fed 인사들 AI발 인플레 경고</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.18)</title>
       <link>https://bluaura.github.io/posts/2026-12-18-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-18-us-market.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-07-kr-market.html</guid>
       <description>KOSPI 5,223.94(-0.34%) · KOSDAQ 707.27(-0.58%). 미국 AI 악재에 반도체 약세, 외국인·기관 1조원 순매도 속 보안(PQC)·지주사로 순환매</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 증시 브리핑 (2026.12.05)</title>
-      <link>https://bluaura.github.io/posts/2026-12-05-us-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-05-us-market.html</guid>
-      <description>S&amp;P 500 7,297.07(-1.47%) · NASDAQ 24,186.78(-2.37%). OpenAI 매출 정체 보도·Nvidia 10-Q 지연에 AI·반도체 급락, 11월 고용 -6,000명에도 12/9 Fed 인상 전망 유지</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
