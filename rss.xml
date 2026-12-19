@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>2026년 미국 증시 10대 사건 심층 분석</title>
+      <link>https://bluaura.github.io/posts/2026-12-20-us-market-2026-top10.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-20-us-market-2026-top10.html</guid>
+      <description>이란 전쟁(S&amp;P 500 약 -10%), 연준 2회 인상(4.00~4.25%), 중간선거 후 하루 -4.36%, 엔비디아 고점 대비 -50%. 사건별 사전 시그널·해결 여부·회고 정리.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.19)</title>
       <link>https://bluaura.github.io/posts/2026-12-19-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-19-us-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-12-08-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-08-us-market.html</guid>
       <description>S&amp;P 500 7,222.54(-1.02%) · NASDAQ 23,826.04(-1.49%). Nvidia 10-Q 지연·Tesla-SpaceX 합병 결렬에 AI주 급락, FOMC 인상 대기</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>한국 증시 브리핑 (2026.12.08)</title>
-      <link>https://bluaura.github.io/posts/2026-12-08-kr-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-08-kr-market.html</guid>
-      <description>KOSPI 5,328.41(+2.00%) · KOSDAQ 729.53(+3.15%). 메모리 고점론에 급락 출발했으나 자사주·기관 매수와 지주·철강·2차전지 순환매로 반등, 외국인 1조 순매도</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
