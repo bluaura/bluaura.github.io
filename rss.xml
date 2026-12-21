@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>한국 증시 브리핑 (2026.12.21)</title>
+      <link>https://bluaura.github.io/posts/2026-12-21-kr-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-21-kr-market.html</guid>
+      <description>KOSPI 5,290.34(+2.72%) · KOSDAQ 759.19(+1.64%). 12월 1~20일 수출 역대 최대·현대차 로봇 기대 15% 급등, 기관 1.3조 순매수 vs 외국인 12일째 매도</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>2026년 미국 증시 10대 사건 심층 분석</title>
       <link>https://bluaura.github.io/posts/2026-12-20-us-market-2026-top10.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-20-us-market-2026-top10.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-09-ai-weekly.html</guid>
       <description>이번 주 AI 업계 주요 소식 30건. OpenAI·Anthropic 학습 중단·연기와 AI발 암호 취약점 공동 발표, Microsoft의 위험 모델 출시 중단 입법 요구</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 증시 브리핑 (2026.12.08)</title>
-      <link>https://bluaura.github.io/posts/2026-12-08-us-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-08-us-market.html</guid>
-      <description>S&amp;P 500 7,222.54(-1.02%) · NASDAQ 23,826.04(-1.49%). Nvidia 10-Q 지연·Tesla-SpaceX 합병 결렬에 AI주 급락, FOMC 인상 대기</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
