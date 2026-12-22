@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>매크로 브리핑 (2026.12.23)</title>
+      <link>https://bluaura.github.io/posts/2026-12-23-macro.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-23-macro.html</guid>
+      <description>오늘 밤 미국 11월 PCE·3분기 GDP 확정치 발표. 12월 소비자신뢰 92.2(예상 101.5) 급락, 연준 1월 인상 확률 약 70%, 반도체 수출통제 법안으로 코스피 -2.21%. 한국 12월 1~20일 수출은 +83.5% 역대 최대</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.22)</title>
       <link>https://bluaura.github.io/posts/2026-12-22-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-22-us-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-12-09-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-09-us-market.html</guid>
       <description>S&amp;P 500 7,257.08(+0.48%) · NASDAQ 24,026.11(+0.84%). Microsoft 주도 소프트웨어 반등, FOMC 25bp 인상·Nvidia 10-Q·Broadcom 실적 D-1</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>매크로 브리핑 (2026.12.09)</title>
-      <link>https://bluaura.github.io/posts/2026-12-09-macro.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-09-macro.html</guid>
-      <description>오늘 韓 3분기 GDP 잠정치(속보 +1.0%), 내일 04:00 FOMC(25bp 인상 약 95%)·22:30 美 11월 CPI(예상 3.7%). 美 11월 NFP -0.6만·임금 +0.2%로 50bp 우려는 줄었지만, AI 수익성 쇼크로 코스피 12/4 -5.01% 후 5,328 회복, 외국인 3일 연속 순매도</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
