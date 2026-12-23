@@ -7,6 +7,19 @@
   },
   "posts": [
     {
+      "slug": "2026-12-23-sector-ai-chips",
+      "title": "AI 칩 전쟁의 현주소: Nvidia의 해자와 밸류체인 투자 지도",
+      "date": "2026-12-23",
+      "tags": [
+        "AI",
+        "반도체",
+        "섹터",
+        "투자전략",
+        "NVDA"
+      ],
+      "summary": "Nvidia 데이터센터 매출 $107.6B(+110%)에도 주가는 고점 대비 반토막. CUDA·공급망 해자와 가격 약점, TPU·Trainium·AMD·Broadcom·HBM 비교."
+    },
+    {
       "slug": "2026-12-23-kr-market",
       "title": "한국 증시 브리핑 (2026.12.23)",
       "date": "2026-12-23",

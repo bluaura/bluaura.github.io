@@ -12,6 +12,13 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>AI 칩 전쟁의 현주소: Nvidia의 해자와 밸류체인 투자 지도</title>
+      <link>https://bluaura.github.io/posts/2026-12-23-sector-ai-chips.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-23-sector-ai-chips.html</guid>
+      <description>Nvidia 데이터센터 매출 $107.6B(+110%)에도 주가는 고점 대비 반토막. CUDA·공급망 해자와 가격 약점, TPU·Trainium·AMD·Broadcom·HBM 비교.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>매크로 브리핑 (2026.12.23)</title>
       <link>https://bluaura.github.io/posts/2026-12-23-macro.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-23-macro.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-11-kr-market.html</guid>
       <description>KOSPI 5,064.32(-5.36%) · KOSDAQ 707.88(-3.53%). 美 AI 데이터센터 자금난·Fed 인상 우려에 외국인 2.7조 순매도, 매도 사이드카 발동</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 증시 브리핑 (2026.12.10)</title>
-      <link>https://bluaura.github.io/posts/2026-12-10-us-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-10-us-market.html</guid>
-      <description>S&amp;P 500 7,258.07(+0.01%) · NASDAQ 24,063.38(+0.16%). Fed 25bp 인상·2027년 추가 인상 시사에도 Micron·반도체 반등으로 보합, Broadcom AI 매출 +245%</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
