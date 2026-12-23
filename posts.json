@@ -7,6 +7,17 @@
   },
   "posts": [
     {
+      "slug": "2026-12-23-ai-weekly",
+      "title": "AI 주간 브리핑 (2026.12.23)",
+      "date": "2026-12-23",
+      "tags": [
+        "AI",
+        "주간브리핑",
+        "테크"
+      ],
+      "summary": "이번 주 AI 업계 주요 소식 30건. Anthropic Claude Opus 5.6·Sonnet 5.6 가격 동결 출시, Mistral 5 Nano 등 단일 GPU 오픈웨이트 확산, 미국 4개 주 AI 기업 소송과 Google FTC 1조원대 합의"
+    },
+    {
       "slug": "2026-12-23-us-market",
       "title": "미국 증시 브리핑 (2026.12.23)",
       "date": "2026-12-23",

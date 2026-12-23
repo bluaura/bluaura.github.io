@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 주간 브리핑 (2026.12.23) · 블루오라 투자노트</title>
+<meta name="description" content="이번 주 AI 업계 주요 소식 30건. Anthropic Claude Opus 5.6·Sonnet 5.6 가격 동결 출시, Mistral 5 Nano 등 단일 GPU 오픈웨이트 확산, 미국 4개 주 AI 기업 소송과 Google FTC 1조원대 합의">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI 주간 브리핑 (2026.12.23)">
+<meta property="og:description" content="이번 주 AI 업계 주요 소식 30건. Anthropic Claude Opus 5.6·Sonnet 5.6 가격 동결 출시, Mistral 5 Nano 등 단일 GPU 오픈웨이트 확산, 미국 4개 주 AI 기업 소송과 Google FTC 1조원대 합의">
+<meta property="article:published_time" content="2026-12-23">
+<link rel="stylesheet" href="/assets/style.css">
+<script>
+(function(){var t=localStorage.getItem('theme');
+if(!t)t=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';
+document.documentElement.setAttribute('data-theme',t);})();
+</script>
+</head>
+<body>
+
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="/"><span class="brand-mark">B</span>블루오라 투자노트</a>
+  <nav class="nav">
+    <a href="/">홈</a>
+    <a href="/rss.xml">RSS</a>
+    <button class="theme-btn" id="themeBtn" aria-label="테마 전환">◐</button>
+  </nav>
+</div></header>
+
+<main class="wrap article">
+  <div class="article-head">
+    <a class="back" href="/">← 목록으로</a>
+    <h1>AI 주간 브리핑 (2026.12.23)</h1>
+    <p class="sub"><span class="tag">AI</span><span class="tag">주간브리핑</span><span class="tag">테크</span> &nbsp;2026-12-23</p>
+  </div>
+
+  <article class="article-body">
+<p>수집 기간: <strong>2026-12-16 ~ 2026-12-23</strong> (KST 2026-12-23 수요일 13시 기준, 최근 7일)</p>
+
+<div class="stats">
+  <div class="stat"><div class="label">수집 기사</div><div class="value">30건</div></div>
+  <div class="stat"><div class="label">이번 주 공개 모델</div><div class="value">19개+</div></div>
+  <div class="stat"><div class="label">최대 투자</div><div class="value">Databricks $4B</div></div>
+  <div class="stat"><div class="label">주목 이슈</div><div class="value">美 4개 주 AI 소송</div></div>
+</div>
+
+<h2>이번 주 핵심 3가지</h2>
+<div class="callout">
+  <p><strong>1. Anthropic, Claude Opus 5.6 / Sonnet 5.6 출시 (12-21)</strong> — 가격 동결($4/$20, $2/$10), 1M 컨텍스트·128K 출력. 단, 마이그레이션 시 400 에러를 유발하는 breaking change가 다수 있어 API 사용자는 점검 필수.</p>
+  <p><strong>2. 오픈웨이트 경쟁 가속</strong> — Mistral 5 Nano(95B/활성 7B, H100 1장)·Flash 프리뷰, Meta Muse Glimmer 1.5(데스크톱용) 공개. 자체 호스팅·온디바이스 선택지가 넓어짐.</p>
+  <p><strong>3. 규제의 무게중심이 법원으로</strong> — 미국 4개 주 법무장관이 9개 AI 기업을 상대로 고위험 모델 출시 중단 소송, Google은 Gemini 아동 개인정보 문제로 FTC에 역대 최대 COPPA 합의금 $1B.</p>
+</div>
+
+<h2>모델 출시·업데이트 (6건)</h2>
+
+<h3>1. Anthropic, Claude Opus 5.6·Sonnet 5.6 공개</h3>
+<p>Opus 5.6은 장시간 에이전트형 코딩·지식 작업용, Sonnet 5.6은 범위가 명확한 코딩·에이전트 작업용으로 포지셔닝됐다. 둘 다 1M 토큰 컨텍스트와 최대 128K 출력을 지원하며 가격은 이전 세대와 동일하다. Opus 5.6은 Zero Data Retention 적격 조직이 아니면 30일 데이터 보관이 필수이고, 미충족 요청은 400 에러를 반환한다. Sonnet 5.6은 thinking 블록 대화 불일치, 일부 MCP 서버 이름, 구버전 computer use 툴 등에서 400 에러가 나는 breaking change가 있다.</p>
+<p><a href="https://platform.claude.com/docs/en/models/opus-5-6/overview">Claude Platform Docs</a> · <a href="https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6.md">What's new in Sonnet 5.6</a> · 2026-12-21</p>
+
+<h3>2. OpenAI, GPT-Ada(Voyager 초청 프리뷰)·GPT-6.2 Cyber 공개</h3>
+<p>OpenAI는 초청제 프리뷰 프로그램 Voyager의 첫 모델로 GPT-Ada를 선보였고, 같은 날 보안 특화 모델 GPT-6.2 Cyber도 내놨다. GPT-6.2 Cyber는 방화벽·모바일 분야의 심각한 취약점을 찾아낸 것으로 보도됐다. Google의 보안 모델 Gemini Titanium 출시 직후여서 사이버 특화 모델 경쟁이 본격화된 모양새다.</p>
+<p><a href="https://llm-stats.com/ai-news">LLM Stats</a> · <a href="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html">The Hacker News</a> · 2026-12-21~22</p>
+
+<h3>3. Google, Gemini Helium 출시 — Hydrogen 대체</h3>
+<p>대량 워크로드와 서브에이전트 운용에 맞춘 중급 범용 모델로, Gemini Hydrogen과 비슷한 지능을 더 낮은 지연·비용으로 제공한다는 설명이다. Google은 출력 토큰을 40% 덜 쓰고 medium thinking 기준 비용이 20~30% 줄어든다고 밝혔다. 가격은 Hydrogen과 같은 입력 $1.50 / 출력 $7.50(100만 토큰당)이며 Gemini API·AI Studio·Antigravity에서 <code>gemini-helium</code>으로 쓸 수 있다.</p>
+<p><a href="https://www.constellationr.com/insights/news/google-launches-gemini-helium-steps-ai-model-cadence">Constellation Research</a> · <a href="https://tech-insider.org/new-ai-models-gemini-helium-gpt-live-1-2-muse-glimmer-1-5-december-18/">Tech Insider</a> · 2026-12-18</p>
+
+<h3>4. OpenAI, GPT-Live-1.2 — 음성 모델에 실시간 영상 추가</h3>
+<p>ChatGPT 음성 모드의 기본 모델이 GPT-Live-1.2로 바뀌었다. 핵심은 영상을 보면서 동시에 말하는 full-duplex video로, 화면 공유를 보며 실시간 안내를 하는 시나리오가 가능하다. 소음·다화자 환경에서 지시 인식도 개선됐다. Realtime API에서 <code>gpt-live-1.2</code>를 지정하고 WebRTC offer에 영상을 포함하면 되며, iOS·Android 유료 플랜에서 라이브 영상·화면 공유가 지원된다.</p>
+<p><a href="https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models/">SiliconANGLE</a> · <a href="https://tech-insider.org/?p=64894">Tech Insider</a> · 2026-12-18</p>
+
+<h3>5. Mistral 5 Nano·Flash 오픈웨이트 프리뷰 (NVIDIA 공동 사전학습)</h3>
+<p>Nano는 총 95B·활성 약 7B 파라미터 MoE로 H100 한 장에서 구동되고, Flash는 422B·활성 24B다. 두 모델 모두 텍스트·이미지 입력과 1M 컨텍스트를 지원한다. API 가격은 Nano 입력 $0.105/출력 $0.30, Flash $0.21/$0.60(100만 토큰당). 라이선스는 수정 MIT로, 호스팅 사업자·대기업을 제외하면 무료다. 사용자 보고로는 한국어 일관성이 떨어진다는 지적이 있다.</p>
+<p><a href="https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia">The Next Web</a> · <a href="https://neurohive.io/en/news/mistral-5-nano-flash-nemochonk-open-models/">Neurohive</a> · 2026-12-17</p>
+
+<h3>6. Meta, Muse Glimmer 1.5 — 일반 데스크톱용 오픈 모델</h3>
+<p>소비자용 데스크톱에서 돌아가도록 설계된 모델로, Meta는 비슷한 크기 모델 4종과 18개 벤치마크에서 비교해 1개를 제외하고 모두 앞섰다고 밝혔다. 가중치는 무료 공개되며, 함께 공개된 오픈소스 <code>muse-inference</code> 패키지 기준 24GiB GPU에서 512K 컨텍스트를 처리할 수 있다.</p>
+<p><a href="https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models/">SiliconANGLE</a> · 2026-12-18</p>
+
+<h2>정책·규제 (6건)</h2>
+
+<h3>7. 미국 4개 주 법무장관, 9개 AI 기업에 고위험 AI 출시 중단 소송</h3>
+<p>Rhode Island·Kentucky·New Mexico·New Hampshire 4개 주가 OpenAI·Google·Meta·Anthropic·DeepSeek 등 미·중 AI 기업을 Rhode Island 연방법원에 제소했다. 독립 감시인이 안전성을 확인할 때까지 고위험 모델의 학습·출시를 막아 달라는 내용이다.</p>
+<p><a href="https://www.blackodix.com/blog/ai-regulation-eu-us-asia-2026">Fairspire</a> · <a href="https://i10x.ai/news/ai-regulation-this-week-laion-cjeu-run-ai-ruling-dec-20-2026">i10x</a> · 2026-12-16</p>
+
+<h3>8. Google, Gemini 아동 개인정보 문제로 FTC에 $1B 합의</h3>
+<p>FTC는 Google이 13세 미만 계정에 Gemini를 부모 동의 없이 기본 활성화해 COPPA를 위반했다고 주장했다. 합의금은 COPPA 사상 최대 규모이며, Google은 학교·부모가 AI Overviews·AI Mode 없는 검색을 쓸 수 있게 하고, 동의 없이 수집된 아동 데이터를 삭제해야 한다. Google은 위법을 인정하지 않았다.</p>
+<p><a href="https://www.thenews.com.pk/latest/1427956-google-pays-1b-ftc-settlement-offers-schools-ai-free-search">The News International</a> · <a href="https://stockanalysis.com/news/google-1b-ftc-settlement-children-ai/">Stock Analysis</a> · 2026-12-16</p>
+
+<h3>9. 백악관 AI 태스크포스 "기존 법으로 충분" 메모</h3>
+<p>백악관 AI 태스크포스가 AI 피해로부터 국민을 보호하는 기존 연방법을 정리한 메모를 내고, 새 권한이 필요한지 현행법을 현대화할지를 각 기관이 검토하라고 밝혔다. 개발사가 제품 피해에 대한 최종 책임을 진다는 입장도 담았다. 신규 규제에 반대해 온 트럼프 행정부 기조의 연장선이다.</p>
+<p><a href="https://usnews.com/news/top-news/articles/2026-12-22/white-house-ai-task-force-says-us-already-has-laws-to-protect-americans">Reuters via US News</a> · 2026-12-22</p>
+
+<h3>10. 민주당 의회 장악 앞두고 빅테크들 규제안 경쟁</h3>
+<p>Microsoft는 프런티어 모델 출시 전 의무 안전성 테스트, OpenAI는 AI 피해를 다루는 신규 연방기관 설립, Anthropic은 AI 랩 내부에 직원 수준 접근권을 가진 독립 감사인 배치를 제안했다. 차기 하원의장 Jeffries는 중대 보안 사고 즉시 공개 의무를 지지하고 있다.</p>
+<p><a href="https://www.usnews.com/news/politics/articles/2026-12-22/factbox-ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress">Reuters via US News</a> · 2026-12-22</p>
+
+<h3>11. 독일 BGH, LAION 학습 데이터 저작권 사건을 EU 사법재판소로 회부</h3>
+<p>AI 학습용 데이터셋 LAION 관련 저작권 사건이 CJEU 판단을 받게 됐다. 같은 주 EU 일반법원은 Run:ai 사건에서 소규모 AI 인수의 심사 범위에 관한 판결을 내렸다. 학습 데이터 TDM(텍스트·데이터 마이닝) 예외의 EU 차원 해석이 나올 수 있는 사안이다.</p>
+<p><a href="https://i10x.ai/news/ai-regulation-this-week-laion-cjeu-run-ai-ruling-dec-20-2026">i10x</a> · 2026-12-14~20</p>
+
+<h3>12. 미국 Pennsylvania, AI 기만 광고 금지법 시행</h3>
+<p>Artificial Intelligence Deceptive Advertising Act(SB 806)가 12월 21일 발효됐다. EU에서는 12월 2일부터 AI Act의 신규 금지 조항과 기존 생성형 AI의 기계 판독 가능 표시 의무가 적용 중이다.</p>
+<p><a href="https://www.blackodix.com/blog/ai-regulation-eu-us-asia-2026">Fairspire</a> · 2026-12-21</p>
+
+<h2>산업 동향·기업 (5건)</h2>
+
+<h3>13. 사이버 특화 프런티어 모델 잇따라 — Opus 5.6, AA Index 1위</h3>
+<p>Google Gemini Titanium에 이어 Anthropic·OpenAI가 보안 역량이 강한 모델을 연달아 냈다. Artificial Analysis 지수에서 Claude Opus 5.6이 65점으로 GPT-6.3 Astra·Gemini 4 Neon을 앞섰다. 양사는 METR 등 외부 평가기관에 직원 수준 접근권을 주기로 했다.</p>
+<p><a href="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html">The Hacker News</a> · 2026-12-22</p>
+
+<h3>14. Anthropic, Nvidia 칩 구매 위해 약 $17B 차입 추진 보도</h3>
+<p>Bloomberg·Reuters에 따르면 Anthropic이 Nvidia의 금융 지원 프로그램을 통해 대출 기관들과 약 170억 달러 규모 협상을 벌이고 있다. 같은 주 TeraWulf는 Anthropic이 임차한 Kentucky 데이터센터 캠퍼스를 위해 $5.25B 규모 담보부 채권을 발행했다.</p>
+<p><a href="https://www.infotech.com/software-reviews/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-14-2026">Info-Tech</a> · <a href="https://ai.lounge.ai/p/ai-funding-this-week-17b-across-29-rounds-dec-14-to-dec-20-dec-21-2026">AI Lounge</a> · 12월 셋째 주</p>
+
+<h3>15. Google, 기존 Workspace Business 고객에 Gemini 에이전트 확대</h3>
+<p>Google에서 직접 구매한 Workspace Business 고객은 12월 16일부터 Gemini 에이전트를 옵트인할 수 있고, 그룹·조직 단위로 접근을 제한할 수 있다. 출시 시점에는 Google Vault와 Data Regions가 적용되지 않는다. 관리자는 Gemini 에이전트 안에서 Claude·OpenAI 모델도 선택할 수 있다.</p>
+<p><a href="https://www.infotech.com/software-reviews/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-14-2026">Info-Tech</a> · 2026-12-16</p>
+
+<h3>16. Anthropic, 직원 약 5,300명이 에이전트 4만3,000개 동시 운용</h3>
+<p>Anthropic이 사내에서 동시에 돌아가는 AI 에이전트가 약 4만3,000개라고 공개했다. 같은 날 Anthropic은 AI 노출도가 높은 산업일수록 생산성 증가가 빠르다는 분석도 내놨다. 에이전트 규모가 커지면서 조직 내 관료주의 같은 운영 문제도 나타난다는 국내 보도가 이어졌다.</p>
+<p><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/">The Neuron</a> · 2026-12-16</p>
+
+<h3>17. Anthropic·OpenAI·Meta, 러시아의 기만적 채용 작전 공동 적발</h3>
+<p>세 회사가 AI 서비스를 악용한 러시아 측 기만 채용 공작을 함께 폭로했다. 경쟁사 간 위협 인텔리전스 공유가 늘어나는 흐름을 보여준다.</p>
+<p><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/">The Neuron</a> · 2026-12-16</p>
+
+<h2>투자·M&amp;A (5건)</h2>
+
+<div class="table-wrap"><table>
+  <thead><tr><th>#</th><th>기업</th><th>규모</th><th>밸류에이션 / 비고</th><th>출처</th></tr></thead>
+  <tbody>
+    <tr><td>18</td><td>Databricks</td><td>$4B</td><td>$236B, 매출 런레이트 $8B 돌파</td><td><a href="https://i10x.ai/news/ai-funding-this-week-databricks-perplexity-cloudflare-dec-20-2026">i10x</a></td></tr>
+    <tr><td>19</td><td>Physical Intelligence</td><td>$1.5B</td><td>$20.6B, 로봇 AI 모델</td><td><a href="https://ai.lounge.ai/p/ai-funding-this-week-17b-across-29-rounds-dec-14-to-dec-20-dec-21-2026">AI Lounge</a></td></tr>
+    <tr><td>20</td><td>Replit ← Cline 인수</td><td>~$110M (전액 주식)</td><td>Replit 최대 인수, 오픈소스 코딩 에이전트</td><td><a href="https://www.saasrise.com/blog/this-week-in-saas-and-ai-december-15-21-2026">SaaSRise</a></td></tr>
+    <tr><td>21</td><td>Goodfire</td><td>$200M Series C</td><td>$2.1B, 해석가능성(interpretability) 연구</td><td><a href="https://www.saasrise.com/blog/this-week-in-saas-and-ai-december-15-21-2026">SaaSRise</a></td></tr>
+    <tr><td>22</td><td>Desert Ant Labs</td><td>€21M Seed</td><td>온디바이스용 소형 AI 모델</td><td><a href="https://techstartups.com/2026/12/21/startup-funding-news-today-december-21-2026-silicon-innovation-catharos-sablefell-dalpha-sterling-more">Tech Startups</a></td></tr>
+  </tbody>
+</table></div>
+
+<h3>18. Databricks, $236B 밸류에 $4B 조달</h3>
+<p>TPG 주도 라운드로, 회사는 매출 런레이트가 80억 달러를 넘었고 성장률이 70% 이상이라고 밝혔다. 같은 주 Perplexity도 $35B 밸류 라운드를 마감했다.</p>
+<p><a href="https://i10x.ai/news/ai-funding-this-week-databricks-perplexity-cloudflare-dec-20-2026">i10x</a> · 2026-12-14~20</p>
+
+<h3>19. Physical Intelligence, $20.6B 밸류에 $1.5B 유치</h3>
+<p>Lux Capital·Avenir 주도. 로봇 범용 AI 모델 개발사로, 이번 주 AI 펀딩 총액(29건·약 $17B) 상위권을 차지했다.</p>
+<p><a href="https://ai.lounge.ai/p/ai-funding-this-week-17b-across-29-rounds-dec-14-to-dec-20-dec-21-2026">AI Lounge</a> · 2026-12-14~20</p>
+
+<h3>20. Replit, 오픈소스 코딩 에이전트 Cline 인수</h3>
+<p>전액 주식 거래로 Replit의 네 번째이자 최대 인수다. Cline의 온프레미스 에이전트 배포·모델 선택 기능을 Replit 클라우드 플랫폼에 결합해 엔터프라이즈를 공략한다. 기존 Cline 사용자에게는 전환 관련 기한이 안내됐다.</p>
+<p><a href="https://aifundingtracker.com/">AI Funding Tracker</a> · 2026-12-16</p>
+
+<h3>21. Goodfire, $200M Series C</h3>
+<p>LLM 내부 동작을 역공학하는 해석가능성 연구 기업으로, 밸류에이션은 21억 달러다.</p>
+<p><a href="https://www.saasrise.com/blog/this-week-in-saas-and-ai-december-15-21-2026">SaaSRise</a> · 2026-12-15</p>
+
+<h3>22. Desert Ant Labs, 온디바이스 AI로 €21M 시드</h3>
+<p>암스테르담 스타트업으로, 사용자 기기에서 직접 돌아가는 소형 모델을 개발한다. Plural·Relentless 공동 주도.</p>
+<p><a href="https://techstartups.com/2026/12/21/startup-funding-news-today-december-21-2026-silicon-innovation-catharos-sablefell-dalpha-sterling-more">Tech Startups</a> · 2026-12-18</p>
+
+<h2>연구·기술 (4건)</h2>
+
+<h3>23. OpenAI, 내부 모델로 Beal 추측 증명 주장 + Lean 형식 증명</h3>
+<p>OpenAI는 미공개 내부 모델이 1993년부터 미해결이던 Beal 추측(AMS 상금 100만 달러)을 증명했다며 45쪽 원고와 Lean 형식 증명을 openai/math 저장소에 공개했다. Fermat의 마지막 정리의 새 증명도 따라 나온다고 주장한다. 다만 Lean 증명은 논문과 다른 경로이고 동료 심사 전 단계다.</p>
+<p><a href="https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/">Unite.AI</a> · <a href="https://ai-tldr.dev/releases/openai-math-beals-conjecture/">AI/TLDR</a> · 2026-12-15</p>
+
+<h3>24. ARC-AGI-3D: 에이전트 45.8% vs 인간 88.1%</h3>
+<p>12개 3D 물리 시뮬레이션 장면·96개 과제 변형으로 규칙 발견·계획·기억·긴급상황 대응을 시험하는 벤치마크(arXiv:2612.29160)다. 최고 에이전트는 45.8%에 그쳤고, 특히 긴급상황 과제는 240회 중 4회만 성공했다.</p>
+<p><a href="https://github.com/diclogic/ai-daily-digest/issues/250">AI Daily Digest</a> · 2026-12-18</p>
+
+<h3>25. Apple 등 "Embodied Fluid Intelligence" — Flint 벤치마크 급등</h3>
+<p>Apple ML 연구진이 Columbia·Stanford 등과 낸 논문(arXiv:2612.29393)에서, 283개 퍼즐로 된 Flint 벤치마크 점수가 반년 새 25.6%(Claude Opus 4.8)에서 98.1%(Gemini 4 Neon)로 뛰어 인간 평균 92.9%를 넘었다고 정리했다.</p>
+<p><a href="https://github.com/diclogic/ai-daily-digest/issues/250">AI Daily Digest</a> · 2026-12-20~21</p>
+
+<h3>26. OpenAI 연구진 "Codex 에이전트가 한 일을 43%는 파악 못 해"</h3>
+<p>OpenAI는 AI 보조 연구의 감독 문제를 다루며, 자사 연구자들이 Codex 에이전트의 작업 내용을 확신하지 못한 경우가 43%였다고 밝혔다. 에이전트 산출물 검증·가시성 확보가 연구 과제로 떠오르고 있다.</p>
+<p><a href="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html">The Hacker News</a> · 2026-12-22</p>
+
+<h2>한국 AI 소식 (4건)</h2>
+
+<h3>27. 네이버, 개인형 AI 에이전트 '버드(Bird)' 출시</h3>
+<p>검색·쇼핑·예약·지도·캘린더·메일 등 자체 서비스 API를 연동해 일상 업무를 대신 처리한다. 결제·예약 확정은 이용자 승인을 거치고, 이용자별 암호화 키 분리와 자체 저장소를 적용했다. 만 19세 이상 본인인증이 필요하며 Google Play·App Store에서 받을 수 있다. 피클·Meta 뮤즈·OpenAI와 국내 에이전트 시장 경쟁이 본격화됐다.</p>
+<p><a href="https://zdnet.co.kr/view?no=20261216092911">ZDNet Korea</a> · 2026-12-16</p>
+
+<h3>28. 정부 2027 경제정책방향 — AI 3대 메가프로젝트, 국민성장펀드 40조</h3>
+<p>반도체·피지컬 AI·AI 데이터센터를 3대 메가프로젝트로 묶어 대통령 주재 회의에서 정례 점검한다. 국민성장펀드 첨단전략산업 지원을 30조에서 40조원으로 늘리고, 온디바이스 AI 반도체 기술개발에 8,000억원을 투입한다.</p>
+<p><a href="https://zdnet.co.kr/view/?no=20261222113219">ZDNet Korea</a> · 2026-12-22</p>
+
+<h3>29. 과기정통부, AI 에이전트 확산 대응 플랫폼 정책 방향 제시</h3>
+<p>일률 규제보다 사업자 간 자율협력과 가이드라인을 우선해 에이전트와 기존 플랫폼의 서비스 연계를 촉진하겠다는 방침이다. 네이버가 피클의 접근을 제한하고 쿠팡이 미승인 에이전트 접근 기준을 만드는 등 플랫폼-에이전트 갈등이 배경이다.</p>
+<p><a href="https://www.news1.kr/it-science/general-science/6390106">뉴스1</a> · 2026-12-17</p>
+
+<h3>30. 국내 기업 60% AI 에이전트에 주요 의사결정 권한…통제체계는 13%</h3>
+<p>채용·인사·구매 등 주요 의사결정 권한을 AI 에이전트에 준 비율이 한국 60%로 글로벌(41%)보다 높았다. 반면 실시간 모니터링·이상 탐지·중단·복구 체계를 갖춘 곳은 13%에 그쳤다.</p>
+<p><a href="https://m.news.nate.com/view/20261222n29003">뉴시스 via 네이트</a> · 2026-12-22</p>
+
+<div class="callout warn">
+  <p><strong>리스크·논란</strong> — 보안 특화 모델이 공격에도 쓰일 수 있는 이중용도 문제가 커지고 있다. OpenAI·Anthropic이 외부 평가기관 접근을 넓힌 것도 이 때문이다. 국내에서는 에이전트에 권한을 넘기는 속도에 비해 통제체계가 크게 뒤처져 있고, 피클이 한 주에 500회 이상의 해킹 시도를 받았다는 보도처럼 간접 프롬프트 인젝션 위협도 현실화됐다.</p>
+</div>
+
+<h2>트렌드 종합</h2>
+<blockquote>
+  <p>이번 주는 "가격은 그대로, 성능과 효율은 위로"가 프런티어 모델의 공통 문법이었다. Claude 5.6, Gemini Helium 모두 가격을 유지하거나 토큰 효율로 실질 비용을 낮췄다. 동시에 Mistral 5·Muse Glimmer처럼 단일 GPU·데스크톱급 오픈웨이트가 강해지며 자체 호스팅이 현실적인 선택지가 됐다. 규제 측면에서는 연방 입법이 막힌 미국에서 주 정부·FTC가 소송과 합의로 실질적 규제를 만들고 있고, 업계는 민주당 의회를 앞두고 규제 설계 주도권 경쟁에 들어갔다. 한국은 네이버 버드 출시와 정부 정책이 맞물리며 "에이전트 vs 플랫폼" 접근권 문제가 새 쟁점으로 부상했다.</p>
+</blockquote>
+
+<h2>개발자 관점 시사점</h2>
+<ul>
+  <li><strong>Claude 5.6 마이그레이션 점검</strong>: thinking 블록 재전송, MCP 서버 이름, 구버전 computer use 툴, 데이터 보관 설정에서 400 에러가 날 수 있다. 모델 ID만 바꾸지 말고 마이그레이션 가이드를 먼저 확인할 것.</li>
+  <li><strong>Gemini 4 Hydrogen 사용자</strong>: Helium이 같은 가격의 후속 모델이다. 다만 독립 테스트에서 환각률 증가 지적이 있어 회귀 테스트 후 전환을 권장.</li>
+  <li><strong>음성·화면 공유 앱</strong>: GPT-Live-1.2의 full-duplex video는 WebRTC 기반 Realtime API로 바로 붙일 수 있어, 화면을 보며 실시간 안내하는 모바일 기능 구현 난이도가 낮아졌다.</li>
+  <li><strong>온디바이스·자체 호스팅</strong>: Muse Glimmer 1.5(24GiB GPU, 512K 컨텍스트), Mistral 5 Nano(H100 1장)가 후보. Mistral은 수정 MIT 라이선스로 대기업·호스팅 사업자 제외 조건이 있으니 상용 배포 전 라이선스 확인 필수. 한국어 품질은 별도 검증 필요.</li>
+  <li><strong>코딩 에이전트 도구</strong>: Cline이 Replit에 인수되며 사용자 전환 기한이 생겼다. Cline 기반 워크플로가 있다면 공지 확인 필요.</li>
+  <li><strong>에이전트 보안</strong>: 플랫폼의 에이전트 접근 제한, 간접 프롬프트 인젝션, 권한 통제 부재가 동시에 이슈다. 에이전트 기능을 넣는다면 사용자 최종 승인·로그·중단 스위치를 기본 설계에 포함할 것.</li>
+</ul>
+
+
+    <div class="disclaimer">
+      이 글은 개인적인 학습과 기록을 위한 것이며, 특정 종목의 매수·매도를 권유하지 않습니다.
+      일정과 수치는 발표 시점에 변경될 수 있으므로 반드시 원문을 확인하시기 바랍니다.
+      투자 판단과 그 결과에 대한 책임은 투자자 본인에게 있습니다.
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer"><div class="wrap">
+  <span>© 2026 bluaura</span>
+  <span>본 블로그의 모든 글은 정보 제공 목적이며 투자 권유가 아닙니다.</span>
+</div></footer>
+
+<script>
+var btn=document.getElementById('themeBtn');
+btn&&btn.addEventListener('click',function(){
+  var r=document.documentElement,n=r.getAttribute('data-theme')==='dark'?'light':'dark';
+  r.setAttribute('data-theme',n);localStorage.setItem('theme',n);
+});
+</script>
+</body>
+</html>
