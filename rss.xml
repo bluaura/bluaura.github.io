@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.24)</title>
+      <link>https://bluaura.github.io/posts/2026-12-24-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-24-us-market.html</guid>
+      <description>S&amp;P 500 7,378.44(+0.82%) · NASDAQ 25,028.96(+1.14%) · Dow 50,106(+0.65%). 유가 급락·미중 휴전 연장·칩주 반등, 근원 PCE 3.4%에 1월 인상 확률 80%대</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>매크로 브리핑 (2026.12.24)</title>
       <link>https://bluaura.github.io/posts/2026-12-24-macro.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-24-macro.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-12-11-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-11-us-market.html</guid>
       <description>S&amp;P 500 7,046.57(-2.91%) · NASDAQ 23,334.34(-3.03%) · Dow 49,148.59(-3.13%). Fed 금리 인상·끈적한 CPI·Nscale 데이터센터 중단發 AI 자금조달 우려로 3대 지수 3% 안팎 급락</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>매크로 브리핑 (2026.12.11)</title>
-      <link>https://bluaura.github.io/posts/2026-12-11-macro.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-11-macro.html</guid>
-      <description>美 11월 CPI 헤드라인 -0.1%·근원 +0.2%(전년비 2.9%)로 컨센서스 부합. 그러나 주거비 재가속에 1월 연속 인상 확률이 약 80%로 오르고 AI 자금난 우려까지 겹쳐 뉴욕 3대 지수가 장중 -3% 가까이 급락. Morgan Stanley는 2027년 3회 인상으로 전환.</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
