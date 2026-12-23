@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>매크로 브리핑 (2026.12.24)</title>
+      <link>https://bluaura.github.io/posts/2026-12-24-macro.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-24-macro.html</guid>
+      <description>미국 11월 Core PCE 전년비 3.4%로 3년 만의 최고(예상 3.3%), 월간은 0.2%로 부합. 내구재 -1.6%·신규주택 4년래 최저로 실물은 둔화. 1월 FOMC 인상 확률 85% 유지, 코스피는 +0.97% 반등.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.23)</title>
       <link>https://bluaura.github.io/posts/2026-12-23-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-23-us-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-12-11-macro.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-11-macro.html</guid>
       <description>美 11월 CPI 헤드라인 -0.1%·근원 +0.2%(전년비 2.9%)로 컨센서스 부합. 그러나 주거비 재가속에 1월 연속 인상 확률이 약 80%로 오르고 AI 자금난 우려까지 겹쳐 뉴욕 3대 지수가 장중 -3% 가까이 급락. Morgan Stanley는 2027년 3회 인상으로 전환.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>한국 증시 브리핑 (2026.12.11)</title>
-      <link>https://bluaura.github.io/posts/2026-12-11-kr-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-11-kr-market.html</guid>
-      <description>KOSPI 5,064.32(-5.36%) · KOSDAQ 707.88(-3.53%). 美 AI 데이터센터 자금난·Fed 인상 우려에 외국인 2.7조 순매도, 매도 사이드카 발동</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
