@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.25)</title>
+      <link>https://bluaura.github.io/posts/2026-12-25-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-25-us-market.html</guid>
+      <description>S&amp;P 500 7,430.93(+0.71%) · NASDAQ 25,187.15(+0.63%) · Dow 50,539.15(+0.86%). 미·중 휴전 6개월 연장에 크리스마스 이브 상승, 칩 규제·Nvidia 강등으로 SOX 주간 -4.4%</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.24)</title>
       <link>https://bluaura.github.io/posts/2026-12-24-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-24-us-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-12-12-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-12-us-market.html</guid>
       <description>S&amp;P 500 7,066.17(+0.28%) · NASDAQ 23,587.96(+1.09%) · Dow 48,993.88(-0.31%). 목요일 급락 후 Broadcom 주도 반등, 유가 6% 폭락에 에너지주 약세. 주간으론 Fed 인상·AI 자금조달 우려로 3대 지수 -2.5~-3.5%</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>카탈리스트 캘린더 (2026.12.12 기준)</title>
-      <link>https://bluaura.github.io/posts/2026-12-12-catalyst-calendar.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-12-catalyst-calendar.html</guid>
-      <description>향후 30/60/90일 시장 주요 이벤트와 영향도 정리</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
