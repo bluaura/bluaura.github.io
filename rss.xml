@@ -19,6 +19,13 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>한국 증시 브리핑 (2026.12.24)</title>
+      <link>https://bluaura.github.io/posts/2026-12-24-kr-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-24-kr-market.html</guid>
+      <description>KOSPI 5,246.43(+0.44%) · KOSDAQ 737.23(-0.45%). 미·중 휴전 연장·수출통제법 거부권 시사에 기관 1.5조 매수, 외국인 매도로 상승폭 제한</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.23)</title>
       <link>https://bluaura.github.io/posts/2026-12-23-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-23-us-market.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-12-catalyst-calendar.html</guid>
       <description>향후 30/60/90일 시장 주요 이벤트와 영향도 정리</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 증시 브리핑 (2026.12.11)</title>
-      <link>https://bluaura.github.io/posts/2026-12-11-us-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-11-us-market.html</guid>
-      <description>S&amp;P 500 7,046.57(-2.91%) · NASDAQ 23,334.34(-3.03%) · Dow 49,148.59(-3.13%). Fed 금리 인상·끈적한 CPI·Nscale 데이터센터 중단發 AI 자금조달 우려로 3대 지수 3% 안팎 급락</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
