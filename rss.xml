@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.26)</title>
+      <link>https://bluaura.github.io/posts/2026-12-26-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-26-us-market.html</guid>
+      <description>S&amp;P 500 7,430.93(+0.71%) · NASDAQ 25,187.15(+0.63%) · Dow 50,539.15(+0.86%). 크리스마스 이브 단축장, 미·중 무역 휴전 6개월 연장에 상승</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.25)</title>
       <link>https://bluaura.github.io/posts/2026-12-25-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-25-us-market.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-15-kr-market.html</guid>
       <description>KOSPI 5,010.04(-2.36%) · KOSDAQ 740.52(+0.86%). 외국인 2.8조 매도에 장중 5,000선 붕괴, AI 자금난 우려·은행주 급락·환율 22원 급등</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>테슬라 테라팹(Terafab) 해부: 무엇을 얼마나 만들고, 메모리·NVIDIA에 무슨 의미인가</title>
-      <link>https://bluaura.github.io/posts/2026-12-14-tsla-terafab.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-14-tsla-terafab.html</guid>
-      <description>2032년 월 100만 장(메모리 70만) 목표, 1단계 $16.8B. 본 팹은 부지 조성 단계, 양산 2028 말 목표 vs 외부 2030 중반. 2029년까지 메모리엔 고객, 수혜는 장비주.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
