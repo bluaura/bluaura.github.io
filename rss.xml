@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2026.12.29)</title>
+      <link>https://bluaura.github.io/posts/2026-12-29-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-29-us-market.html</guid>
+      <description>S&amp;P 500 7,418.97(-0.16%) · NASDAQ 25,090.63(-0.38%). AI 칩 수출통제법 발효 확정과 미국의 쿠바 타격에 반도체 중심 약세</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>한국 증시 브리핑 (2026.12.28)</title>
       <link>https://bluaura.github.io/posts/2026-12-28-kr-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-28-kr-market.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-16-ai-weekly.html</guid>
       <description>이번 주 AI 업계 주요 소식 30건. GPT-6.3 Astra가 가격 동결로 출시됐고, Meta Muse·모두의 AI·네이버 버드가 일주일 새 한국에 나오며 개인 에이전트 경쟁이 본격화</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 증시 브리핑 (2026.12.15)</title>
-      <link>https://bluaura.github.io/posts/2026-12-15-us-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-15-us-market.html</guid>
-      <description>S&amp;P 500 6,984.58(-1.15%) · NASDAQ 23,308.75(-1.18%). 반도체 급락(SOX -3.07%)·Fed 추가 인상 우려로 S&amp;P 500 조정 영역 재진입, Oracle OCI +146%에도 FCF -244억 달러</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
