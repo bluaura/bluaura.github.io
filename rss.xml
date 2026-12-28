@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>한국 증시 브리핑 (2026.12.28)</title>
+      <link>https://bluaura.github.io/posts/2026-12-28-kr-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-28-kr-market.html</guid>
+      <description>KOSPI 5,139.09(-2.05%) · KOSDAQ 737.70(+0.06%). 미 대중 반도체 수출통제법 자동 발효 수순에 삼성전자·SK하이닉스 급락, 개인 2.2조 매도</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.26)</title>
       <link>https://bluaura.github.io/posts/2026-12-26-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-26-us-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-12-15-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-15-us-market.html</guid>
       <description>S&amp;P 500 6,984.58(-1.15%) · NASDAQ 23,308.75(-1.18%). 반도체 급락(SOX -3.07%)·Fed 추가 인상 우려로 S&amp;P 500 조정 영역 재진입, Oracle OCI +146%에도 FCF -244억 달러</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>매크로 브리핑 (2026.12.15)</title>
-      <link>https://bluaura.github.io/posts/2026-12-15-macro.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-15-macro.html</guid>
-      <description>오늘 밤 美 11월 PPI(근원 예상 +0.2%) 발표. 1월 인상 확률은 약 80%에서 74~77%로 진정, 12/11 코스피 -5.36% 급락 후 반등, 韓 12월 초순 수출 +83.4%</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
