@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>매크로 브리핑 (2026.12.31)</title>
+      <link>https://bluaura.github.io/posts/2026-12-31-macro.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-31-macro.html</guid>
+      <description>12월 FOMC 의사록: 거의 모든 위원이 추가 인상 지지, 일부 50bp 언급 — 나스닥 -1.4%, 2년물은 오히려 하락. 한국 11월 생산 반등에도 소비·투자 두 달째 감소. 한국 증시는 1/4 첫 거래일에 의사록·CPI·수출을 한꺼번에 반영</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2026.12.30)</title>
       <link>https://bluaura.github.io/posts/2026-12-30-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-30-us-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-12-17-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-17-us-market.html</guid>
       <description>S&amp;P 500 6,974.08(+1.17%) · NASDAQ 23,448.50(+1.48%). 중국발 칩 수출 확대 기대와 Apple-Micron 85억 달러 계약에 반도체지수 +5.99%, 금리·달러·유가도 동반 상승</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>매크로 브리핑 (2026.12.17)</title>
-      <link>https://bluaura.github.io/posts/2026-12-17-macro.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-17-macro.html</guid>
-      <description>美 11월 소매판매 0.0%로 부합, 컨트롤그룹은 +0.7%로 예상(+0.4%) 상회. 반면 12월 종합 PMI는 51.3으로 9개월 최저. 1월 인상 확률 82.7%, S&amp;P 500 +1.17% 반등, 원/달러 1,350원</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
