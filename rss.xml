@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2027.01.01)</title>
+      <link>https://bluaura.github.io/posts/2027-01-01-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2027-01-01-us-market.html</guid>
+      <description>S&amp;P 500 7,265.61(-0.90%) · NASDAQ 24,493.17(-0.96%). Iran 공습 우려 유가 6% 급등·구리 관세로 4일 연속 하락, 2026년 S&amp;P 500 +6.1%로 마감</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>매크로 브리핑 (2027.01.01)</title>
       <link>https://bluaura.github.io/posts/2027-01-01-macro.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2027-01-01-macro.html</guid>
@@ -206,12 +213,5 @@
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-19-catalyst-calendar.html</guid>
       <description>향후 30/60/90일 시장 주요 이벤트와 영향도 정리</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미국 증시 브리핑 (2026.12.18)</title>
-      <link>https://bluaura.github.io/posts/2026-12-18-us-market.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-18-us-market.html</guid>
-      <description>S&amp;P 500 7,196.60(+3.19%) · NASDAQ 24,420.18(+4.14%). Anthropic $17B 칩 조달설에 Nvidia +11.9%, AI·반도체 이틀째 폭등. Micron은 호실적에도 시간외 약 -5%</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
