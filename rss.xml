@@ -5,6 +5,13 @@
   <description>국내외 증시·섹터·개별 종목을 데이터로 뜯어보는 기록</description>
   <language>ko</language>
     <item>
+      <title>미국 증시 브리핑 (2027.01.02)</title>
+      <link>https://bluaura.github.io/posts/2027-01-02-us-market.html</link>
+      <guid isPermaLink="true">https://bluaura.github.io/posts/2027-01-02-us-market.html</guid>
+      <description>S&amp;P 500 7,265.61(-0.90%) · NASDAQ 24,493.17(-0.96%). 2026년 마지막 날 Iran 재공습 검토에 유가 7% 급등, 10년물 5.21%, 반도체 수출통제법 발효 앞두고 기술주 약세 — S&amp;P 연간 +6.1%</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>미국 증시 브리핑 (2027.01.01)</title>
       <link>https://bluaura.github.io/posts/2027-01-01-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2027-01-01-us-market.html</guid>
@@ -205,13 +212,6 @@
       <link>https://bluaura.github.io/posts/2026-12-19-us-market.html</link>
       <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-19-us-market.html</guid>
       <description>S&amp;P 500 7,301.33(+1.46%) · NASDAQ 24,888.18(+1.92%). 3일 연속 반등·사상 최대 쿼드러플 위칭, Micron 호실적에도 -6.2%, Fed 인사들 AI발 인플레 경고</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>카탈리스트 캘린더 (2026.12.19 기준)</title>
-      <link>https://bluaura.github.io/posts/2026-12-19-catalyst-calendar.html</link>
-      <guid isPermaLink="true">https://bluaura.github.io/posts/2026-12-19-catalyst-calendar.html</guid>
-      <description>향후 30/60/90일 시장 주요 이벤트와 영향도 정리</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
     </item>
 </channel></rss>
